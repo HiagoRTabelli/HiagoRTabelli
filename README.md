@@ -4,17 +4,8 @@
   <p><i>Focused on learning, building solid fundamentals, and seeking my first opportunity as an Intern or Junior Developer.</i></p>
 
   <p align="center">
-    <a href="https://linkedin.com/in/hiago-t-01422284" target="_blank">
-      <img src="https://skillicons.dev/icons?i=linkedin" width="32" height="32" alt="LinkedIn" />
-    </a>
-    &nbsp;&nbsp;
-    <a href="https://github.com/HiagoRTabelli/Portfolio" target="_blank">
-      <img src="https://skillicons.dev/icons?i=github" width="32" height="32" alt="GitHub Portfolio" />
-    </a>
-    &nbsp;&nbsp;
-    <a href="mailto:hiagorodriguestabelli@gmail.com">
-      <img src="https://skillicons.dev/icons?i=gmail" width="32" height="32" alt="Gmail" />
-    </a>
+    <a href="https://linkedin.com/in/hiago-t-01422284"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="mailto:hiagorodriguestabelli@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   </p>
 </div>
 
@@ -53,17 +44,8 @@
 ### 📫 Let's Connect!
 
 <div align="center">
-  <a href="https://linkedin.com/in/hiago-t-01422284" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="36" height="36" alt="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/HiagoRTabelli/Portfolio" target="_blank">
-    <img src="https://skillicons.dev/icons?i=github" width="36" height="36" alt="GitHub Portfolio" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="mailto:hiagorodriguestabelli@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" width="36" height="36" alt="Gmail" />
-  </a>
+  <a href="https://linkedin.com/in/hiago-t-01422284"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:hiagorodriguestabelli@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   
   <p><i>Open to Internships, Assistant, and Junior Web/Full Stack Developer opportunities.</i></p>
 </div>
